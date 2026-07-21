@@ -16,4 +16,5 @@ class InterviewSession(BaseModel):
     questions: list[str] = []
     status: InterviewStatusEnum = InterviewStatusEnum.IN_PROGRESS
     answers: list[Answer] = []
-    current_index: int = 0     
+    current_index: int = 0
+    introText: str = ""     
